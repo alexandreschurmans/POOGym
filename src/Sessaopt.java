@@ -45,7 +45,7 @@ public class Sessaopt extends Atividade {
      * Devolve os dados completos da sessão de personal training.
      * @return Nível e dados comuns da atividade
      */
-    public String getDetalhes() {
+    public String getDetalhes() {   
         return "[Personal Training - " + nivel + "] " + getInformacaoBase();
     }
 }
